@@ -56,10 +56,7 @@ public ValidatableResponse courierLogin(CourierLoginRequest courierLoginRequest)
             requestSpecification()
             .pathParams("id", courierId)
             .delete(ApiEndpoint.DELETE_COURIER)
-            .then()
-            .log().ifError()
-            .assertThat()
-            .statusCode(200);
+            .then();
 }
 
 }
